@@ -9,11 +9,13 @@ body-classes: profile-page
 
 <h1 class="profile-name" id="elisa-fazzari">Elisa Fazzari</h1>
 
-<p class="profile-subtitle">Cosmology &amp; university teaching</p>
+<p class="profile-subtitle">Cosmologist | Theoretical phisicist </p>
 
-I am a cosmologist with a **PhD in Astronomy, Astrophysics and Space Science** from the joint programme of Sapienza University of Rome and the University of Rome Tor Vergata. I study what observations of the expanding Universe can tell us about **dark energy, gravity and the Hubble tension**.
+I'm a theoretical physicist and cosmologist with a **PhD in Astrophysics** from the joint doctoral programme of Sapienza University of Rome and the University of Rome Tor Vergata. My research focuses on understanding some of the biggest open questions in cosmology, particularly the **nature of dark energy and the Hubble tension**, by studying what observations of the expanding Universe can tell us.
 
-I enjoy helping students work through the same questions that drive my research: how to turn a physical idea into a model, test it against data and understand what the result can tell us. At Sapienza, I have taught undergraduate mathematics and led practical sessions in Bayesian inference for Master’s and PhD students.
+My work combines **mathematical modelling, scientific programming, and statistical data analysis**. I use Python, numerical simulations, and Bayesian inference to investigate complex problems, compare theoretical predictions with observational data, and extract meaningful insights. Beyond cosmology, I'm interested in applying these skills to new challenges where quantitative reasoning and data-driven approaches can make a difference.
+
+I've also always been passionate about **teaching and sharing knowledge**. I enjoy making complex ideas accessible and helping others discover the beauty of physics and mathematics. At Sapienza, I've taught undergraduate mathematics and led hands-on sessions on Bayesian inference for Master's and PhD students.
 
 [Research projects](projects.qmd) · [Teaching and mentoring](tutoring.qmd)
 :::
@@ -26,8 +28,8 @@ I enjoy helping students work through the same questions that drive my research:
 
 ## Research interests
 
-- **Late-time cosmic acceleration.** I test models of dynamical dark energy and modified gravity against observations, including Type Ia supernovae, baryon acoustic oscillations and cosmic chronometers.
-- **Cosmography and the Hubble tension.** I develop ways to reconstruct the expansion history from data with minimal assumptions about the underlying dynamics.
+- **Late-time cosmic acceleration.** I investigate through model dependent and independent approaches dynamical dark energy and modified gravity against observations, including Type Ia supernovae, baryon acoustic oscillations and cosmic chronometers.
+- **Hubble tension.** I study possible theoretical models, particularly in modified gravity that could solve the tensions between different datasets. 
 - **Scientific computing and inference.** I build reusable Python workflows for Bayesian parameter estimation, including Cobaya pipelines and numerical checks. I have also used genetic algorithms to explore modified-gravity models.
 - **Early-Universe physics.** I have studied the background evolution and observational constraints of $f(R)$ inflation.
 
@@ -36,13 +38,13 @@ I enjoy helping students work through the same questions that drive my research:
 ## Academic background
 
 - **PhD in Astronomy, Astrophysics and Space Science**, Sapienza University of Rome and University of Rome Tor Vergata, awarded 6 November 2026. My doctoral research examined dark energy and cosmological tensions under the supervision of Alessandro Melchiorri and Giovanni Montani.
-- **Visiting researcher**, Instituto de Física Teórica (IFT UAM–CSIC), Madrid, April–June 2026. I worked with Savvas Nesseris on testing modified gravity with genetic algorithms.
-- **Visiting researcher**, University of Sheffield, March 2024 and March 2025. I worked with William Giarè and Eleonora Di Valentino on late-time cosmology and cosmography. The first visit was supported by a COST Action CosmoVerse Short-Term Scientific Mission grant.
+- **Visiting researcher**, Instituto de Física Teórica (IFT UAM–CSIC), Madrid, April–June 2026. I worked with Prof. Savvas Nesseris on testing modified gravity with Genetic Algorithms.
+- **Visiting researcher**, University of Sheffield, March 2024 and March 2025. I worked with Dr. William Giarè and Dr. Eleonora Di Valentino on late-time cosmology and cosmography. 
 - **MSc in Astronomy and Astrophysics** and **BSc in Physics**, Sapienza University of Rome (2023 and 2021, both 110/110 cum laude).
 
 ## Contact
 
-[elisa.fazzari@uniroma1.it](mailto:elisa.fazzari@uniroma1.it) · [ORCID](https://orcid.org/0009-0005-0594-4128)
+[elisa.fazzari17@gmail.com](mailto:elisa.fazzari17@gmail.com) · [ORCID](https://orcid.org/0009-0005-0594-4128)
 
 ## Download CV
 
